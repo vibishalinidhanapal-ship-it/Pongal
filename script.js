@@ -6,3 +6,25 @@ function change(){
 	input.value="";
 	list.append(item);
 }
+
+function openGift() {
+
+    let gift = document.getElementById("gift-box");
+
+    gift.classList.add("open");
+
+    setTimeout(function() {
+
+        document.getElementById("surprise-message").style.display = "block";
+
+    }, 600);
+
+}
+
+function closeGift() {
+
+    document.getElementById("surprise-message").style.display = "none";
+
+    document.getElementById("gift-box").classList.remove("open");
+
+}
