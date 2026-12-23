@@ -14,3 +14,121 @@ body{
 #button{
   color:brown;
 }
+/* Gift Surprise Section */
+
+.gift-section {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.gift-section h2 {
+    color: #ffd700;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.gift-section p {
+    color: white;
+    margin-bottom: 30px;
+}
+
+/* Gift Box */
+
+.gift-box {
+    position: relative;
+    width: 150px;
+    height: 130px;
+    margin: 50px auto;
+    cursor: pointer;
+}
+
+.gift-body {
+    position: absolute;
+    bottom: 0;
+    width: 150px;
+    height: 100px;
+    background: #d71935;
+    border: 3px solid gold;
+    border-radius: 8px;
+    box-shadow: 0 10px 20px #0005;
+}
+
+.gift-ribbon {
+    position: absolute;
+    left: 55px;
+    width: 35px;
+    height: 100%;
+    background: gold;
+}
+
+.gift-lid {
+    position: absolute;
+    top: 0;
+    left: -10px;
+    width: 170px;
+    height: 35px;
+    background: #ff3048;
+    border: 3px solid gold;
+    border-radius: 8px;
+    z-index: 2;
+    transition: 0.8s;
+}
+
+.gift-bow {
+    position: absolute;
+    top: -45px;
+    left: 52px;
+    font-size: 45px;
+    z-index: 3;
+    transition: 0.8s;
+}
+
+/* Open Animation */
+
+.gift-box.open .gift-lid {
+    transform: translate(35px, -65px) rotate(25deg);
+}
+
+.gift-box.open .gift-bow {
+    transform: translate(45px, -65px) rotate(35deg);
+}
+
+/* Surprise Message */
+
+#surprise-message {
+    display: none;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #fffaf0;
+    color: #b51d32;
+    border-radius: 20px;
+    box-shadow: 0 0 30px gold;
+    animation: pop 0.7s ease;
+}
+
+#surprise-message p {
+    color: #174b36;
+    line-height: 1.8;
+    margin: 20px 0;
+}
+
+#surprise-message button {
+    padding: 12px 30px;
+    background: #d71935;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    cursor: pointer;
+}
+
+@keyframes pop {
+    from {
+        opacity: 0;
+        transform: scale(0.5);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
